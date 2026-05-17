@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://candidate-shortlisting-backend-33g3.onrender.com",
+  baseURL: "https://candidate-shortlisting-backend1.onrender.com",
 });
 
 export default API;
